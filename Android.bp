@@ -147,32 +147,6 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "libSEGModel",
-    owner: "xiaomi",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/lib64/libSEGModel.so",
-            ],
-            shared_libs: [
-                "liblog",
-                "libopencv_core_se",
-                "libopencv_imgproc_se",
-                "libm",
-                "libdl",
-                "libc",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
     name: "lib_android_keymaster_keymint_utils_prebuilt",
     owner: "xiaomi",
     strip: {
@@ -524,32 +498,6 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "libopencv_core_se",
-    owner: "xiaomi",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/lib64/libopencv_core_se.so",
-            ],
-            shared_libs: [
-                "libdl",
-                "libm",
-                "liblog",
-                "libz",
-                "libc++_shared",
-                "libc",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
     name: "libopencv_imgproc",
     owner: "xiaomi",
     strip: {
@@ -565,31 +513,6 @@ cc_prebuilt_library_shared {
                 "libdl",
                 "libm",
                 "libc++",
-                "libc",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
-    name: "libopencv_imgproc_se",
-    owner: "xiaomi",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/lib64/libopencv_imgproc_se.so",
-            ],
-            shared_libs: [
-                "libopencv_core_se",
-                "libdl",
-                "libm",
-                "libc++_shared",
                 "libc",
             ],
         },
@@ -834,6 +757,7 @@ cc_prebuilt_library_shared {
                 "liblog",
                 "libutils",
                 "libcom.xiaomi.metadatautils",
+                "libcom.xiaomi.debug",
                 "libc++",
                 "libc",
                 "libm",
@@ -8581,6 +8505,51 @@ cc_prebuilt_library_shared {
                 "libminikin.xiaomi",
                 "libcom.xiaomi.ionutils",
                 "libMiPhotoFilter",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "64",
+    relative_install_path: "camera/plugins",
+    prefer: true,
+    device_specific: true,
+}
+
+cc_prebuilt_library_shared {
+    name: "com.xiaomi.plugin.watermarkV2",
+    owner: "xiaomi",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: [
+                "proprietary/odm/lib64/camera/plugins/com.xiaomi.plugin.watermarkV2.so",
+            ],
+            shared_libs: [
+                "libcutils",
+                "liblog",
+                "libutils",
+                "libcamera_metadata",
+                "libcom.xiaomi.pluginutils",
+                "libcom.xiaomi.metadatautils",
+                "libcom.xiaomi.debug",
+                "libnativewindow",
+                "libui-v34",
+                "libEGL",
+                "libGLESv3",
+                "libpendant_wrapper",
+                "libcom.xiaomi.ionutils",
+                "libjpeg",
+                "libyuv",
+                "libpng",
+                "libz",
+                "libpiex",
+                "libexpat",
+                "libminikin.xiaomi",
                 "libc++",
                 "libc",
                 "libm",
@@ -18026,6 +17995,36 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
+    name: "libpendant_wrapper",
+    owner: "xiaomi",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: [
+                "proprietary/odm/lib64/libpendant_wrapper.so",
+            ],
+            shared_libs: [
+                "liblog",
+                "libMiPhotoFilter",
+                "libEGL",
+                "libGLESv3",
+                "libdl",
+                "libm",
+                "libz",
+                "libnativewindow",
+                "libvulkan",
+                "libc",
+            ],
+        },
+    },
+    compile_multilib: "64",
+    prefer: true,
+    device_specific: true,
+}
+
+cc_prebuilt_library_shared {
     name: "libportrait_repair_qnn",
     owner: "xiaomi",
     strip: {
@@ -19921,6 +19920,7 @@ cc_prebuilt_binary {
                 "android.frameworks.sensorservice-V1-ndk",
                 "android.hardware.sensors-V3-ndk",
                 "libhidlbase",
+                "libstagefright_foundation",
                 "libc++",
                 "libc",
                 "libm",
