@@ -19582,6 +19582,18 @@ android_app_import {
     product_specific: true,
 }
 
+android_app_import {
+    name: "MiuiScanner",
+    owner: "xiaomi",
+    apk: "proprietary/product/priv-app/MiuiScanner/MiuiScanner.apk",
+    certificate: "platform",
+    dex_preopt: {
+        enabled: false,
+    },
+    privileged: true,
+    product_specific: true,
+}
+
 prebuilt_etc_xml {
     name: "vendor.xiaomi.hardware.dynamiccameraserver.xml",
     owner: "xiaomi",

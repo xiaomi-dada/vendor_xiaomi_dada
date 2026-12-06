@@ -2383,6 +2383,7 @@ PRODUCT_PACKAGES += \
     odm_lib_rfsa_adsp_libmialgo_tracker_cdsp_skel_so \
     odm_lib_rfsa_adsp_libmlawbpostproc_dsp_skel_so \
     MiuiCamera \
+    MiuiScanner \
     vendor.xiaomi.hardware.dynamiccameraserver.xml \
     vendor.xiaomi.hardware.quickcamera.xml \
     android.hardware.biometrics.face-v4.xml \
