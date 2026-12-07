@@ -1809,7 +1809,8 @@ PRODUCT_COPY_FILES += \
     vendor/xiaomi/dada/proprietary/vendor/etc/vibrator/primitive_effect_1.bin:$(TARGET_COPY_OUT_VENDOR)/etc/vibrator/primitive_effect_1.bin \
     vendor/xiaomi/dada/proprietary/vendor/etc/vibrator/primitive_effect_2.bin:$(TARGET_COPY_OUT_VENDOR)/etc/vibrator/primitive_effect_2.bin \
     vendor/xiaomi/dada/proprietary/vendor/etc/vibrator/primitive_effect_7.bin:$(TARGET_COPY_OUT_VENDOR)/etc/vibrator/primitive_effect_7.bin \
-    vendor/xiaomi/dada/proprietary/vendor/etc/vibrator/primitive_effect_8.bin:$(TARGET_COPY_OUT_VENDOR)/etc/vibrator/primitive_effect_8.bin
+    vendor/xiaomi/dada/proprietary/vendor/etc/vibrator/primitive_effect_8.bin:$(TARGET_COPY_OUT_VENDOR)/etc/vibrator/primitive_effect_8.bin \
+    vendor/xiaomi/dada/proprietary/vendor/firmware/modemfirmware-cn.img:$(TARGET_COPY_OUT_VENDOR)/firmware/modemfirmware-cn.img
 
 PRODUCT_PACKAGES += \
     android.hardware.camera.common-V1-ndk_prebuilt \
